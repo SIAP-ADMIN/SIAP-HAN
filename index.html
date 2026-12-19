@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal SIAP-HAN</title>
+<meta name="description" content="Satu pintu untuk Jaket-Berita, SIP-HAN, dan SI-JAK-HAN.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:Arial,Helvetica,sans-serif;min-height:100vh;color:#fff;
+    background:
+      radial-gradient(circle at 15% 0%,rgba(255,215,130,.35),transparent 42%),
+      radial-gradient(circle at 90% 100%,rgba(255,120,120,.22),transparent 45%),
+      linear-gradient(160deg,#4a0d16 0%,#6d1220 45%,#8a1a2b 100%);
+    padding:28px 18px 40px;
+  }
+  .wrap{max-width:560px;margin:0 auto}
+  .badge{display:inline-block;background:linear-gradient(90deg,#d9a441,#f3d27a);color:#4a0d16;
+    font-weight:bold;font-size:12px;letter-spacing:2px;padding:6px 14px;border-radius:999px}
+  h1{font-size:32px;line-height:1.15;margin:16px 0 8px;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+  h1 .gold{background:linear-gradient(90deg,#f6d67c,#fff3c4,#d9a441);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:#f6e3e3;font-size:15px;line-height:1.55;margin-bottom:26px}
+  a.app{
+    display:flex;align-items:center;gap:16px;text-decoration:none;color:#3a0a12;
+    background:linear-gradient(145deg,#ffffff,#fff6e8);
+    border:2px solid rgba(243,210,122,.85);border-radius:20px;
+    padding:20px 18px;margin-bottom:16px;
+    box-shadow:0 10px 28px rgba(0,0,0,.32),inset 0 1px 0 #fff;
+    transition:transform .15s ease,box-shadow .15s ease;
+  }
+  a.app:active{transform:scale(.98)}
+  a.app:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,0,0,.38),inset 0 1px 0 #fff}
+  .icon{flex:0 0 58px;width:58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;
+    font-size:28px;background:linear-gradient(145deg,#7a1626,#a51f34);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px rgba(122,22,38,.4)}
+  .txt{flex:1;min-width:0}
+  .name{font-size:20px;font-weight:bold;letter-spacing:.3px}
+  .desc{font-size:13.5px;color:#7a4a52;line-height:1.45;margin-top:3px}
+  .arrow{font-size:26px;color:#b8860b;font-weight:bold}
+  .foot{text-align:center;color:#eecfcf;font-size:12.5px;margin-top:26px;line-height:1.6}
+  .ver{display:inline-block;margin-top:8px;border:1px solid rgba(243,210,122,.6);color:#f3d27a;
+    border-radius:999px;padding:3px 12px;font-size:11px;letter-spacing:1px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">SISTEM ADMINISTRASI PORTAL PERTAHANAN</span>
+  <h1>Portal<br><span class="gold">SIAP-HAN</span></h1>
+  <p class="sub">Pilih aplikasi yang mau dibuka. Semua jalan di GitHub, gampang dibuka dari HP.</p>
+
+  <a class="app" href="https://jaket-berita.github.io/JAKET-BERITA/">
+    <span class="icon">📰</span>
+    <span class="txt">
+      <span class="name">Jaket-Berita</span>
+      <span class="desc" style="display:block">Dek M Insight — piket monitoring, laporan DMI, absensi apel.</span>
+    </span>
+    <span class="arrow">›</span>
+  </a>
+
+  <a class="app" href="https://sip-han.github.io/SIP-HAN/">
+    <span class="icon">✉️</span>
+    <span class="txt">
+      <span class="name">SIP-HAN</span>
+      <span class="desc" style="display:block">Sistem Informasi Persuratan Pertahanan — SIAP-GAS-HAN &amp; Buat Surat.</span>
+    </span>
+    <span class="arrow">›</span>
+  </a>
+
+  <a class="app" href="https://pk-infohan.github.io/SI-JAK-HAN/">
+    <span class="icon">🗂️</span>
+    <span class="txt">
+      <span class="name">SI-JAK-HAN</span>
+      <span class="desc" style="display:block">PK-Infohan — perjanjian kinerja, tabel &amp; cetak A4, login admin.</span>
+    </span>
+    <span class="arrow">›</span>
+  </a>
+
+  <a class="app" href="https://jaket-berita.github.io/JAKET-BERITA/perpustakaan.html">
+    <span class="icon">📚</span>
+    <span class="txt">
+      <span class="name">Perpustakaan Best</span>
+      <span class="desc" style="display:block">Koleksi surat, LC, dan khutbah Bang Best di Google Drive.</span>
+    </span>
+    <span class="arrow">›</span>
+  </a>
+
+  <div class="foot">
+    <span class="ver">SIAP-HAN v2 &bull; 19-12-2026</span>
+  </div>
+</div>
+</body>
+</html>
